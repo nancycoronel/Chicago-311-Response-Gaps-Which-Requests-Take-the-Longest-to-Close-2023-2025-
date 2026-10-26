@@ -1,2 +1,103 @@
-# Chicago-311-Response-Gaps-Which-Requests-Take-the-Longest-to-Close-2023-2025-
+# Chicago 311 Response Gaps: Which Requests Take the Longest to Close 2023 2025
 Analyzed 5.3M City of Chicago 311 service requests (2023-2025) to identify which departments, request types, and time periods have the longest closure times, and recommend ways to streamline processes and reduce delays.
+
+
+# Project Background
+I analyzed 311 Service Request data from 2023–2025 to evaluate closure-time performance and identify the departments, request types, and time periods associated with longer delays. The analysis focused on closure time, request volume, department owner, and request type to identify areas for further investigation for improvement. 
+The City of Chicago has encountered a total of 5,286,526 non duplicate intake requests that have been closed and completed with the average closure time being 13 days. The available 311 Service Request data spans through various dimensions and metrics, including closure time, department owner, closure time by request type.
+
+
+Reporting to the Operations Manager, an in depth analysis was conducted to evaluate 311 Service Requests closure time performance over several years (2023-2025). This comprehensive review provides insights that internal cross functional teams will utilize to streamline processes and enhance 311 Service Requests targeted performance. 
+
+
+The key insights and recommendations focus on the following areas. 
+- Closure trends – Focusing on analyzing the average closure time across all request types to propose strategies to streamline processes in affected departments. 
+- Volume of Intake Requests – Evaluating total number of requests per request type and performance to identify areas for improvement.
+
+
+The SQL queries used to inspect and clean the data for this analysis can be found here [01_Data_Cleaning_and_Transformation.sql](01_Data_Cleaning_and_Transformation.sql).
+Targeted SQL queries regarding various business questions can be found here [02_Deep_Analysis.sql](02_Deep_Analysis.sql).
+An interactive Tableau dashboard used to report and explore closure trends can be found here [[link](https://public.tableau.com/app/profile/nancy.coronel/viz/Book2_17913105603670/Dashboard)]. 
+
+# Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram)
+The City of Chicago database structure as seen below consists of one table - 311 Service Requests with a total row count of 5,286,526 records.
+A description of the table is as follows:
+
+
+# Executive Summary
+### Overview of Findings
+After closure times peaked in mid 2023, the City of Chicago experienced a decline, with a consistent drop in 2024 and 2025 progressively seeing faster closure time. Key performance indicators have all shown a year over year decrease in closure time 29% from 14 - 10 days and increase in request volume 2.2% from 1.78M - 1.82M. While this decline can be targeted to faster processing time despite increase of volume, the following sections will explore additional contributing factors and highlight key opportunity areas for improvement. Below is the overview page from the 311 City of Chicago Requests dashboard and more examples are included throughout the report. The entire interactive dashboard can be seen here [[link](https://public.tableau.com/app/profile/nancy.coronel/viz/Book2_17913105603670/Dashboard)]
+
+<img width="1285" height="379" alt="311 Requests Overview" src="https://github.com/user-attachments/assets/feef7af4-ffb4-48b5-a696-97f438c3224f" />
+
+
+<img width="991" height="232" alt="image" src="https://github.com/user-attachments/assets/353036a3-cd50-4a2a-b722-eccefc9e0eeb" />
+
+# Insights Deep Dive
+## Closure Time:
+1. Closure times rise sharply in Q2 and Q3. 
+   - May (20 days), June (21 days) and July (20 days) 2023 had the longest closure times for requests across all years, with June the highest.
+   - Q2 and Q3 consistently show longer closure times each year, at a smaller scale in later years 
+2. Quarter 4 always shows a sharp decline in closure times.
+   - Because only closed requests are included, recent months like Q4 2025 may look faster than they will once all requests are resolved. Q4 was also the best quarter in 2023 and 2024, so a strong similar result fits the seasonal pattern, but the size of the improvement should be treated with caution.
+3. Closure times improved throughout 2025.
+   - In 2025, Q2 and Q3 showed seasonal spikes (Q2 rose 32% from Q1), but each quarter’s closure time was faster than the same quarter in prior years.
+   - Q1 starts strong (7.5 days in February 2025) lower than 2024 (11.9 days) and 2023 (14.3 days).
+   - Q2-Q3 saw longer closure times, greater than 10 days per month.
+
+<img width="645" height="249" alt="Average Closure Requests" src="https://github.com/user-attachments/assets/14ebae24-d0a6-447b-92e2-2d38b3383ef7" />
+
+4. Sidewalk inspection requests typically are the slowest to close, although it sees a continuous improvement in closure time, falling from 1,015 days in January 2023 to January (535 days) in 2025 (nearly 50% decrease).
+5. Protected Bike Lane remains one of the slowest request types in 2025 with closure times reaching (527 days) in March 2025 while December ended at (259 days) showing improvement through the year.
+6. For most of the top slowest request types, the average is higher than the median, meaning a handful of extremely long-running requests inflate the average suggesting the focus should be on reviewing those few long-running requests rather than the typical ones.
+   - Sidewalk Inspection and Protected Bike Lane are the exceptions. Their medians (671 and 319 days) sit slightly above their averages (633 and 309 days), which suggests a broader slowness rather than a few extreme requests. 
+
+<img width="646" height="297" alt="Avg closure times departments" src="https://github.com/user-attachments/assets/73bffe6c-039b-42e2-9a0f-f620fa66db4f" />
+
+# Volume Requests:
+1. Volume of requests closely follows the average closure time patterns, rising and falling with seasonality, which suggests that seasonal volume could be a factor in longer closure times across 2023-2025.
+2. Total volume requests increased by 2.2% from 2024 to 2025.
+3. Closure time increased from February to August 2025 with requests increasing from 122K in February to 178K in August followed by a sharp drop of intake requests from 178K in August to 156K in September (-12% drop) where closure times also experienced a drop from 11.9 to 10.6 days (-11% drop). 
+4. Average closure times show a decline trend from 2023 to 2025, while request volume stays seasonal, peaking each year during the summer.
+
+<img width="641" height="253" alt="Nr  Volume Request" src="https://github.com/user-attachments/assets/3928b79e-b2dc-4778-b402-be7d60b5e1e3" />
+
+6. Large request volume does not always result in high closure times.
+   - 311 Information Calls and Aircraft Noise Complaints have some of the largest request volumes but average 0 days to close requests, showing that the relationship between volume and closure time varies by request type.
+   - The cause isn’t confirmed, but seasonal patterns and request complexity of specific request types are possible factors rather than volume alone.
+7. The department of CDOT has one of the largest volume request types: Potholes and Street Complaints that typically take 31 days, a 9% drop since 2024.
+
+<img width="634" height="299" alt="Nr requests by departments" src="https://github.com/user-attachments/assets/54bab412-7ce9-438e-9f90-22ebaee2a41a" />
+
+# Departments:
+1. DOB – Buildings is the slowest department, with the slowest closure times across all years (2023-2025), peaking at 108 days in September 2023, versus the 74-day department average. 
+2. CDOT – Department of Transportation consistently has among the slowest performance every year, with an average closure time of 66 days to close requests, while handling the 3rd highest volume of requests across all years, making it a priority due to its scale of impact. 
+3. BACP – Business Affairs and Consumer Protection follows in 3rd place for closure times at 47 days.
+   - BACP’s closure time rose from 48 days in 2023 to 53 in 2024, then improved to 39 in 2025, though it remains among the three slowest departments 
+4. Health averaged 30 days in 2023 and 22 in 2024, then rose to 33 in 2025, its highest in three years. Request volume also rose 7% in 2025.  
+   - The Department of Health's closure times and volume both rose in 2025, though one year isn’t enough to say they’re related.
+5. Street and Sanitation, CDOT, and DWM hold the largest total volume among the 10 slowest departments across all years, but only CDOT combines high volume with slow closure times, while the other two close requests faster.
+
+<img width="1282" height="436" alt="image" src="https://github.com/user-attachments/assets/0df20636-cc67-4390-970a-4b1409b67bb7" />
+
+
+<img width="1283" height="272" alt="Department Closure time 2" src="https://github.com/user-attachments/assets/cac592fd-f8d7-4cb3-9f31-5250549ddf52" />
+
+# Recommendations:
+Based on the uncovered insights, I would recommend the Operations Manager to consider the following actionable points that the City of Chicago can take away from the analysis.
+
+
+1. Closure Times
+  - Reduce closure times during seasonal fluctuations in Q2 and Q3 by ensuring proper staffing and physical labor & resource allocation during high volume demands.
+Q2 closure time rose 32% from Q1, to about 12 days in 2025. 
+2. Volume of Requests
+   - Plan staffing around the seasonal volume peak. Volume rises from February to August and closure times rise with it, so add capacity ahead of Q2 and Q3 instead of reacting after delays build.
+   - Don’t treat volume alone as the problem. Large-volume request types like 311 Information Calls and Aircraft Noise Complaints close in about 0 days, so focus intervention on request types where high volume and slow closure show up together.
+   - Look at request complexity and processing steps for slow types. Since volume doesn’t fully explain delays, check whether approvals, inspections, or follow-up work are the bottleneck.
+3. Request Types
+   - Prioritize Sidewalk Inspection and Protected Bike Lane requests.
+      - Perform process review as they account for some of the slowest closure times, Sidewalk inspection with 633 average days vs Protected Bike Lane at 309 days. For both, the median is above the average, meaning a few fast closures pull the average down while the typical request is slow. This points to a process wide delay rather than a few stuck cases.
+   - Investigate what is driving the extended processing time for these request types, mainly whether delays are related to inspections, approvals, follow up work, or other steps in the request process.
+4. Departments
+   - Look into CDOT – Department of Transportation to prioritize as it combines high request volume with high average overall closure time 66 days and 426.31K requests in total
+      - Review DOB and BACP as secondary priorities given their consistently high average closure times despite lower request volumes. 
