@@ -15,9 +15,9 @@ The key insights and recommendations focus on the following areas.
 - Volume of Intake Requests – Evaluating total number of requests per request type and performance to identify areas for improvement.
 
 
-The SQL queries used to inspect and clean the data for this analysis can be found here [01_Data_Cleaning_and_Transformation.sql](01_Data_Cleaning_and_Transformation.sql).
-Targeted SQL queries regarding various business questions can be found here [02_Deep_Analysis.sql](02_Deep_Analysis.sql).
-An interactive Tableau dashboard used to report and explore closure trends can be found here [[link](https://public.tableau.com/app/profile/nancy.coronel/viz/Book2_17913105603670/Dashboard)]. 
+The SQL queries used to inspect and clean the data for this analysis can be found here [Data_Cleaning_and_Transformation](01_Data_Cleaning_and_Transformation.sql).
+Targeted SQL queries regarding various business questions can be found here [Deep_Analysis](02_Deep_Analysis.sql).
+An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/Book2_17913105603670/Dashboard)]. 
 
 # Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram)
 The City of Chicago database structure as seen below consists of one table - 311 Service Requests with a total row count of 5,286,526 records.
