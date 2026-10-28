@@ -23,7 +23,7 @@ An interactive Tableau dashboard used to report and explore closure trends can b
 The City of Chicago database structure as seen below consists of one table - 311 Service Requests with a total row count of 5,286,526 records.
 A description of the table is as follows:
 
-<img width="266" height="578" alt="Untitled (2)" src="https://github.com/user-attachments/assets/7d90b6ee-97a6-4d00-9c52-e8f48cbc99dc" />
+<img width="260" height="574" alt="Untitled (2)" src="https://github.com/user-attachments/assets/ab4ab56f-c3b3-444a-a326-4e9f18b25d02" />
 
 # Executive Summary
 ### Overview of Findings
