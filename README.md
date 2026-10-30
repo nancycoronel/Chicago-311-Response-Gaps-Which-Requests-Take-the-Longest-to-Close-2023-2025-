@@ -108,4 +108,11 @@ Q2 closure time rose 32% from Q1, to about 12 days in 2025.
    - Investigate what is driving the extended processing time for these request types, mainly whether delays are related to inspections, approvals, follow up work, or other steps in the request process.
 4. Departments
    - Look into CDOT – Department of Transportation to prioritize as it combines high request volume with high average overall closure time 66 days and 426.31K requests in total
-      - Review DOB and BACP as secondary priorities given their consistently high average closure times despite lower request volumes. 
+      - Review DOB and BACP as secondary priorities given their consistently high average closure times despite lower request volumes.
+    
+# Caveats
+
+Caveats 1: Closed requests only. Open requests aren’t in the data, so recent months (Q4 2025) look faster than they really are, and the slowest requests may be missing entirely.
+
+Caveats 2: No cause, only patterns. The data shows when and where closures are slow, not why. Staffing, budgets, request complexity, and weather aren’t in the dataset, so the staffing recommendations are hypotheses.
+
