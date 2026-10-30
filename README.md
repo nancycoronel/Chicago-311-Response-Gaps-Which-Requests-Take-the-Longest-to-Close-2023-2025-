@@ -112,7 +112,7 @@ Q2 closure time rose 32% from Q1, to about 12 days in 2025.
     
 # Caveats
 
-Caveats 1: Closed requests only. Open requests aren’t in the data, so recent months (Q4 2025) look faster than they really are, and the slowest requests may be missing entirely.
+Caveat 1: Closed requests only. Open requests aren’t in the data, so recent months (Q4 2025) look faster than they really are, and the slowest requests may be missing entirely.
 
-Caveats 2: No cause, only patterns. The data shows when and where closures are slow, not why. Staffing, budgets, request complexity, and weather aren’t in the dataset, so the staffing recommendations are hypotheses.
+Caveat 2: No cause, only patterns. The data shows when and where closures are slow, not why. Staffing, budgets, request complexity, and weather aren’t in the dataset, so the staffing recommendations are hypotheses.
 
