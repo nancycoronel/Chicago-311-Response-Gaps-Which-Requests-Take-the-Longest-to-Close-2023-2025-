@@ -56,7 +56,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
    - Sidewalk Inspection and Protected Bike Lane are the exceptions. Their medians (671 and 319 days) sit slightly above their averages (633 and 309 days), which suggests a broader slowness rather than a few extreme requests. 
 8. Potholes(47 days ,37 days), building violations (88 days, 99 days), tree planting (218 days, 169 days) and plumbing violations (88 days 92 days) take longer to close in Q2 and Q3.
 
-<img width="646" height="297" alt="Avg closure times departments" src="https://github.com/user-attachments/assets/73bffe6c-039b-42e2-9a0f-f620fa66db4f" />
+<img width="779" height="278" alt="sidewa" src="https://github.com/user-attachments/assets/764f9068-c5e3-4ef3-8f83-1e35526a60c5" />
 
 <img width="484" height="298" alt="q233" src="https://github.com/user-attachments/assets/00abff0e-9ba8-4c4c-b7ed-9002949e6d1d" />
 
@@ -74,8 +74,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
 7. The department of CDOT has one of the largest volume request types: Potholes and Street Complaints that typically take 31 days, a 9% drop since 2024.
 8. CDOT’s Pothole in Street requests are among the top 5 by volume (37K in 2024, 28K in 2025). Closure times peak in Q2 and Q3, however improving from 30 to 27 days, a 10% drop.
 
-
-<img width="634" height="299" alt="Nr requests by departments" src="https://github.com/user-attachments/assets/54bab412-7ce9-438e-9f90-22ebaee2a41a" />
+<img width="780" height="289" alt="311" src="https://github.com/user-attachments/assets/1a9dcc5c-4196-4202-afe7-69408543aeeb" />
 
 # Departments:
 1. DOB – Buildings is the slowest department across all years (2023-2025), peaking at 108 days in September 2023, versus the 74-day department average. 
@@ -91,7 +90,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
 7. CDOT should be looked into first, having higher volume requests at 136.9K and closure times 40 days in 2025.
    - CDOT - Street and Sanitation have the largest volume requests nearly 238 % more at 462.4K but have faster closure times in comparison at 20 days.
 
-<img width="1282" height="436" alt="image" src="https://github.com/user-attachments/assets/0df20636-cc67-4390-970a-4b1409b67bb7" />
+<img width="781" height="367" alt="departmentt" src="https://github.com/user-attachments/assets/a456c987-5845-44a8-a375-bab36325d468" />
 
 # Recommendations:
 Based on the uncovered insights, I would recommend the Operations Manager to consider the following actionable points that the City of Chicago can take away from the analysis.
