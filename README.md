@@ -57,7 +57,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
 
 <img width="895" height="390" alt="slowest requests" src="https://github.com/user-attachments/assets/105dea9e-2094-44bf-8ad7-d966d3d65cbf" />
 
-<img width="874" height="384" alt="top 10 slowest request q2q3" src="https://github.com/user-attachments/assets/b7cbd711-0773-4fce-9e58-609be6ac0e4e" />
+<img width="883" height="379" alt="top 10 slow requests" src="https://github.com/user-attachments/assets/db3d094c-5f4f-4c90-92b4-e8d977a818fe" />
 
 # Volume Requests:
 1. Volume of requests closely follows the average closure time patterns, rising and falling with seasonality, which suggests that seasonal volume could be a factor in longer closure times across 2023-2025.
