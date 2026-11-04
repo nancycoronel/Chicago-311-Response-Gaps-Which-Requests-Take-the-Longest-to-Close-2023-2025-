@@ -29,10 +29,9 @@ A description of the table is as follows:
 ### Overview of Findings
 After closure times peaked in mid 2023, the City of Chicago experienced a decline, with a consistent drop in 2024 and 2025 progressively seeing faster closure time. Key performance indicators have all shown a year over year decrease in closure time 29% from 14 - 10 days and increase in request volume 2.2% from 1.78M - 1.82M. While this decline can be targeted to faster processing time despite increase of volume, the following sections will explore additional contributing factors to closure times and highlight key opportunity areas for improvement. Below is the overview page from the 311 City of Chicago Requests dashboard and more examples are included throughout the report. The entire interactive dashboard can be seen here [[link](https://public.tableau.com/app/profile/nancy.coronel/viz/Book2_17913105603670/Dashboard)]
 
-<img width="1285" height="379" alt="311 Requests Overview" src="https://github.com/user-attachments/assets/feef7af4-ffb4-48b5-a696-97f438c3224f" />
+<img width="884" height="384" alt="closure time over time" src="https://github.com/user-attachments/assets/26b7c7bd-ed21-48e0-960d-0d1e0393fee1" />
 
-
-<img width="991" height="232" alt="image" src="https://github.com/user-attachments/assets/353036a3-cd50-4a2a-b722-eccefc9e0eeb" />
+<img width="881" height="378" alt="metrics table" src="https://github.com/user-attachments/assets/24ebf59a-1515-4be2-9b1c-96ebea80cba3" />
 
 # Insights Deep Dive
 ## Closure Time:
@@ -46,7 +45,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
    - Q1 starts strong (7.5 days in February 2025) lower than 2024 (11.9 days) and 2023 (14.3 days).
    - Q2-Q3 saw longer closure times, greater than 10 days per month, lower than overall average across (2023-2025).
 
-<img width="645" height="249" alt="Average Closure Requests" src="https://github.com/user-attachments/assets/14ebae24-d0a6-447b-92e2-2d38b3383ef7" />
+<img width="888" height="394" alt="avg close time" src="https://github.com/user-attachments/assets/1cb8643c-0391-4dcc-8cae-5850f87588a1" />
 
 4. Sidewalk inspections requests contribute to longer closure times with an overall average at 633 days.
    - Sidewalk inspections generally have the longest closure time across all quarters peaking in Q1 755 average days.
@@ -56,9 +55,9 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
    - Sidewalk Inspection and Protected Bike Lane are the exceptions. Their medians (671 and 319 days) sit slightly above their averages (633 and 309 days), which suggests a broader slowness rather than a few extreme requests. 
 8. Potholes(47 days ,37 days), building violations (88 days, 99 days), tree planting (218 days, 169 days) and plumbing violations (88 days 92 days) take longer to close in Q2 and Q3.
 
-<img width="779" height="278" alt="sidewa" src="https://github.com/user-attachments/assets/764f9068-c5e3-4ef3-8f83-1e35526a60c5" />
+<img width="895" height="390" alt="slowest requests" src="https://github.com/user-attachments/assets/105dea9e-2094-44bf-8ad7-d966d3d65cbf" />
 
-<img width="484" height="298" alt="q233" src="https://github.com/user-attachments/assets/00abff0e-9ba8-4c4c-b7ed-9002949e6d1d" />
+<img width="874" height="384" alt="top 10 slowest request q2q3" src="https://github.com/user-attachments/assets/b7cbd711-0773-4fce-9e58-609be6ac0e4e" />
 
 # Volume Requests:
 1. Volume of requests closely follows the average closure time patterns, rising and falling with seasonality, which suggests that seasonal volume could be a factor in longer closure times across 2023-2025.
@@ -66,7 +65,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
 3. Closure time increased from February to August 2025 with requests increasing from 122K in February to 178K in August followed by a sharp drop of intake requests from 178K in August to 156K in September (-12% drop) where closure times also experienced a drop from 11.9 to 10.6 days (-11% drop). 
 4. Average closure times show a decline trend from 2023 to 2025, while request volume stays seasonal, peaking each year during the summer, each year higher volume than prior years.
 
-<img width="641" height="253" alt="Nr  Volume Request" src="https://github.com/user-attachments/assets/3928b79e-b2dc-4778-b402-be7d60b5e1e3" />
+<img width="892" height="387" alt="request volume" src="https://github.com/user-attachments/assets/16649920-82ee-4888-803f-009c06a1ecc1" />
 
 6. Large request volume does not always result in high closure times.
    - 311 Information Calls and Aircraft Noise Complaints have some of the highest request volumes but average 0 days to close requests, showing that the relationship between volume and closure time varies by request type.
@@ -74,7 +73,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
 7. The department of CDOT has one of the largest volume request types: Potholes and Street Complaints that typically take 31 days, a 9% drop since 2024.
 8. CDOT’s Pothole in Street requests are among the top 5 by volume (37K in 2024, 28K in 2025). Closure times peak in Q2 and Q3, however improving from 30 to 27 days, a 10% drop.
 
-<img width="780" height="289" alt="311" src="https://github.com/user-attachments/assets/1a9dcc5c-4196-4202-afe7-69408543aeeb" />
+<img width="879" height="395" alt="request by volume" src="https://github.com/user-attachments/assets/fea8dd2b-905d-460f-b2ba-08b8818403b8" />
 
 # Departments:
 1. DOB – Buildings is the slowest department across all years (2023-2025), peaking at 108 days in September 2023, versus the 74-day department average. 
@@ -90,7 +89,7 @@ After closure times peaked in mid 2023, the City of Chicago experienced a declin
 7. CDOT should be looked into first, having higher volume requests at 136.9K and closure times 40 days in 2025.
    - CDOT - Street and Sanitation have the largest volume requests nearly 238 % more at 462.4K but have faster closure times in comparison at 20 days.
 
-<img width="781" height="367" alt="departmentt" src="https://github.com/user-attachments/assets/a456c987-5845-44a8-a375-bab36325d468" />
+<img width="881" height="388" alt="department performance closure time" src="https://github.com/user-attachments/assets/a77e52f6-9ae4-4634-ba50-ebe0500f3500" />
 
 # Recommendations:
 Based on the uncovered insights, I would recommend the Operations Manager to consider the following actionable points that the City of Chicago can take away from the analysis.
