@@ -17,9 +17,7 @@ The key insights and recommendations focus on the following areas.
 
 The SQL queries used to inspect and clean the data for this analysis can be found here [Data_Cleaning_and_Transformation](01_Data_Cleaning_and_Transformation.sql).
 Targeted SQL queries regarding various business questions can be found here [Deep_Analysis](02_Deep_Analysis.sql).
-An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/Book2_17913105603670/Dashboard). 
-
-[Interactive Dashboard] (https://public.tableau.com/app/profile/nancy.coronel/viz/Chicago311ServiceRequestResponseGapsWheredoRequestTakeLongertoClose-2023-2025/MedianView)
+An interactive Tableau dashboard used to report and explore closure trends can be found here [Interactive Dashboard](https://public.tableau.com/app/profile/nancy.coronel/viz/Chicago311ServiceRequestResponseGapsWheredoRequestTakeLongertoClose-2023-2025/MedianView)
 
 # Data Structure & Initial Checks Dataset Structure and ERD (Entity Relationship Diagram)
 The City of Chicago database structure as seen below consists of one table - 311 Service Requests with a total row count of 5,286,526 records.
